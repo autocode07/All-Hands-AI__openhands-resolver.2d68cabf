@@ -1,0 +1,10 @@
+mypy.ini
+.env
+.envrc
+__pycache__
+output/
+.vscode
+archive/
+.mypy_cache
+.DS_Store
+dist/
