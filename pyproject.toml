@@ -19,7 +19,7 @@ packages = [
 python = "^3.11"
 openhands-ai = "^0.9.5"
 pandas = "^2.2.3"
-pytest = "^8.3.3"
+pytest = ">=8.3.3,<10.0.0"
 
 [tool.poetry.group.dev.dependencies]
 mypy = "*"
