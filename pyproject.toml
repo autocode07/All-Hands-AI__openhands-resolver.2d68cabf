@@ -18,7 +18,7 @@ packages = [
 [tool.poetry.dependencies]
 python = "^3.11"
 openhands-ai = "^0.9.5"
-pandas = "^2.2.3"
+pandas = ">=2.2.3,<4.0.0"
 pytest = "^8.3.3"
 
 [tool.poetry.group.dev.dependencies]
